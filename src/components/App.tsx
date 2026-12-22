@@ -625,7 +625,7 @@ function AuthPage({ onAuth, notice }: { onAuth: (info: AuthInfo) => void; notice
       <section className="bg-[var(--accent)] px-5 pb-10 pt-12 text-white sm:px-10 lg:flex lg:flex-col lg:justify-between lg:py-14">
         <div>
           <p className="flex items-center gap-2.5 text-lg font-extrabold tracking-tight">
-            <Icon name="wallet" size={24} />
+            <img src="/chapy-logo.png" alt="Chapy Money" className="h-9 w-9 shrink-0 rounded-[10px] object-cover ring-1 ring-white/25" />
             <span>Chapy Money</span>
           </p>
           <p className="mt-1 text-sm text-white/70">catatan uang pribadi</p>
@@ -3668,9 +3668,7 @@ export function App() {
       {/* Sidebar desktop */}
       <aside className="fixed inset-y-0 left-0 z-40 hidden w-60 flex-col border-r border-[var(--border)] bg-[var(--surface)] px-4 py-6 md:flex">
         <p className="flex items-center gap-2.5 px-2 text-lg font-extrabold tracking-tight">
-          <span className="flex h-9 w-9 items-center justify-center rounded-[10px] bg-[var(--accent)] text-white">
-            <Icon name="wallet" size={20} />
-          </span>
+          <img src="/chapy-logo.png" alt="Chapy Money" className="h-9 w-9 shrink-0 rounded-[10px] border border-[var(--border)] object-cover" />
           <span>
             Chapy Money
           </span>
@@ -3736,9 +3734,7 @@ export function App() {
       <header className="sticky top-0 z-40 border-b border-[var(--border)] bg-[var(--bg)] pt-[env(safe-area-inset-top)] md:hidden">
         <div className="flex items-center justify-between gap-3 px-4 py-3">
           <div className="flex items-center gap-2">
-            <span className="flex h-8 w-8 items-center justify-center rounded-[9px] bg-[var(--accent)] text-white">
-              <Icon name="wallet" size={17} />
-            </span>
+            <img src="/chapy-logo.png" alt="Chapy Money" className="h-8 w-8 shrink-0 rounded-[9px] border border-[var(--border)] object-cover" />
             <div className="leading-tight">
               <p className="font-extrabold tracking-tight">
                 Chapy Money
