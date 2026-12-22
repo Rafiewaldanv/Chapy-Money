@@ -1,0 +1,14 @@
+{
+  "background_color": "#faf8f3",
+  "description": "Catatan uang pribadi: pemasukan, pengeluaran, anggaran, target tabungan, dan laporan dalam Rupiah.",
+  "display": "standalone",
+  "icons": [
+    { "purpose": "any", "sizes": "512x512", "src": "/icon-512.png", "type": "image/png" }
+  ],
+  "lang": "id",
+  "name": "Chapy Money",
+  "scope": "/",
+  "short_name": "Chapy Money",
+  "start_url": "/",
+  "theme_color": "#14532d"
+}
